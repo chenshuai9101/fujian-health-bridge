@@ -34,6 +34,7 @@ footer a{color:#cfe0d8}
 form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;max-width:560px}
 label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
 input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;border-radius:8px;font-size:15px;font-family:inherit}
+button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
 </style>
 </head>
 <body>
@@ -45,6 +46,7 @@ input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;borde
     <a href="tcm.html">TCM</a>
     <a href="gastric-cancer.html">Gastric cancer</a>
     <a href="prices.html">Prices</a>
+    <a href="accompaniment.html">Accompaniment</a>
     <a href="assessment.html">Free record review</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -81,6 +83,7 @@ input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;borde
     <div class="card"><h3><a href="dental-implants.html">Dental implants</a></h3><p>Single implant or full-arch restoration at a leading stomatology hospital.</p></div>
     <div class="card"><h3><a href="tcm.html">TCM &amp; rehabilitation</a></h3><p>Acupuncture, tuina, post-op rehab and chronic pain programmes.</p></div>
     <div class="card"><h3><a href="gastric-cancer.html">Cancer &amp; complex care</a></h3><p>Gastric/colorectal cancer, haematology, CAR-T, BNCT — a second opinion from senior specialists.</p></div>
+    <div class="card"><h3><a href="accompaniment.html">Hospital accompaniment</a></h3><p>Bilingual companion: booking, registration, interpretation, records. From ¥400–800/day.</p></div>
   </div>
 </section>
 
@@ -106,7 +109,7 @@ input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;borde
 
 <section id="contact">
   <h2>Free assessment</h2>
-  <form>
+  <form id="assessment-form" onsubmit="return submitAssessment(event)">
     <label>Name</label><input type="text" name="name">
     <label>Email or WhatsApp</label><input type="text" name="contact">
     <label>What do you need?</label>
@@ -118,14 +121,33 @@ input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;borde
       <option>Other</option>
     </select>
     <label>Tell us about your case</label><textarea name="notes" rows="3"></textarea>
-    <p><a class="btn" href="#">Submit →</a></p>
-    <p class="small">Or WhatsApp: <strong><a href="https://wa.me/8618259148057">+86 182 5914 8057</a></strong> · Email: <strong>chenshuai9101@163.com</strong> · WeChat: <strong>18259148057</strong></p>
+    <p><button class="btn" type="submit">Submit →</button></p>
+    <p class="small">This opens your email app with a pre-filled message. Or write to us directly: <strong>chenshuai9101@163.com</strong> · WeChat: <strong>18259148057</strong></p>
   </form>
 </section>
 
 <footer>
   <p><strong>Fujian Health Bridge</strong> — patient coordination for self-pay international patients visiting Fujian, China.</p>
-  <p>We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
+  <p class="small">We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
+  <p class="small"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
 </footer>
+<script>
+function submitAssessment(e){
+  e.preventDefault();
+  var f=e.target;
+  var name=(f.name.value||'').trim();
+  var contact=(f.contact.value||'').trim();
+  var need=f.need.value;
+  var notes=(f.notes.value||'').trim();
+  var subject='Free assessment — '+(name||'new enquiry');
+  var body='Name: '+name+'
+Contact: '+contact+'
+Service: '+need+'
+
+'+notes;
+  window.location.href='mailto:chenshuai9101@163.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  return false;
+}
+</script>
 </body>
 </html>

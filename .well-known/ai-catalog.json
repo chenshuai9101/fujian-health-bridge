@@ -10,49 +10,77 @@
       "displayName": "Fujian Health Bridge home",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/",
-      "description": "Home: price comparison, services, process, FAQ, contact."
+      "description": "price comparison, services, process, FAQ, contact"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:checkup",
       "displayName": "Fujian Health Bridge — checkup",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/checkup.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "full-body checkup cost and what is included"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:dental-implants",
       "displayName": "Fujian Health Bridge — dental-implants",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "dental implant cost and process"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:tcm",
       "displayName": "Fujian Health Bridge — tcm",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/tcm.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "TCM acupuncture, tuina and rehabilitation in Fuzhou"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:gastric-cancer",
       "displayName": "Fujian Health Bridge — gastric-cancer",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "gastric cancer treatment in Fujian"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:prices",
       "displayName": "Fujian Health Bridge — prices",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/prices.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "2026 price comparison of 25 procedures"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:accompaniment",
+      "displayName": "Fujian Health Bridge — accompaniment",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html",
+      "description": "English-speaking hospital accompaniment in Fuzhou (from ¥400-800/day)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:assessment",
       "displayName": "Fujian Health Bridge — assessment",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/assessment.html",
-      "description": "Procedure page: cost, process, FAQ."
+      "description": "free medical record review and preliminary assessment"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:privacy",
+      "displayName": "Fujian Health Bridge — privacy",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/privacy.html",
+      "description": "privacy policy"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:terms",
+      "displayName": "Fujian Health Bridge — terms",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/terms.html",
+      "description": "terms of service"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:disclaimer",
+      "displayName": "Fujian Health Bridge — disclaimer",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html",
+      "description": "medical disclaimer"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:llms",

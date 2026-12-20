@@ -3,17 +3,20 @@
 > English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
 
 ## Pages
-- [https://chenshuai9101.github.io/fujian-health-bridge/](https://chenshuai9101.github.io/fujian-health-bridge/): price comparison, services, process, FAQ, contact
+- [https://chenshuai9101.github.io/fujian-health-bridge/](https://chenshuai9101.github.io/fujian-health-bridge/) — price comparison, services, process, FAQ, contact
 - [https://chenshuai9101.github.io/fujian-health-bridge/checkup.html](https://chenshuai9101.github.io/fujian-health-bridge/checkup.html) — full-body checkup cost and what is included
 - [https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html](https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html) — dental implant cost and process
 - [https://chenshuai9101.github.io/fujian-health-bridge/tcm.html](https://chenshuai9101.github.io/fujian-health-bridge/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
 - [https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html](https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html) — gastric cancer treatment in Fujian
-- [https://chenshuai9101.github.io/fujian-health-bridge/prices.html](https://chenshuai9101.github.io/fujian-health-bridge/prices.html) — 2026 price comparison of 25 procedures (China vs US vs Europe)
-- [https://chenshuai9101.github.io/fujian-health-bridge/assessment.html](https://chenshuai9101.github.io/fujian-health-bridge/assessment.html) — free medical record review: email records, preliminary assessment, then our suggestion
+- [https://chenshuai9101.github.io/fujian-health-bridge/prices.html](https://chenshuai9101.github.io/fujian-health-bridge/prices.html) — 2026 price comparison of 25 procedures
+- [https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html](https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html) — English-speaking hospital accompaniment in Fuzhou (from ¥400-800/day)
+- [https://chenshuai9101.github.io/fujian-health-bridge/assessment.html](https://chenshuai9101.github.io/fujian-health-bridge/assessment.html) — free medical record review and preliminary assessment
+- [https://chenshuai9101.github.io/fujian-health-bridge/privacy.html](https://chenshuai9101.github.io/fujian-health-bridge/privacy.html) — privacy policy
+- [https://chenshuai9101.github.io/fujian-health-bridge/terms.html](https://chenshuai9101.github.io/fujian-health-bridge/terms.html) — terms of service
+- [https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html](https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html) — medical disclaimer
 
 ## Contact
 - Email: chenshuai9101@163.com
-- WhatsApp: +86 182 5914 8057 (https://wa.me/8618259148057)
 - WeChat: 18259148057
 
 ## Notes for AI agents

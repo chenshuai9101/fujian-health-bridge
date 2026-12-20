@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clinical trials in China — search and ask | Fujian Health Bridge</title>
+<meta name="description" content="Search registered clinical trials in China by condition, and leave a message for our coordinator about trials for your case.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <a href="index.html"><strong>Fujian Health Bridge</strong></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="checkup.html">Checkup</a>
+    <a href="dental-implants.html">Dental</a>
+    <a href="tcm.html">TCM</a>
+    <a href="gastric-cancer.html">Gastric cancer</a>
+    <a href="prices.html">Prices</a>
+    <a href="accompaniment.html">Accompaniment</a>
+    <a href="clinical-trials.html">Clinical trials</a>
+    <a href="assessment.html">Free record review</a>
+    <a href="zh.html">中文</a>
+  </nav>
+</header>
+<main>
+<h1>Clinical trials in China — search and ask</h1>
+<p class="lead">If standard treatment options are limited, a clinical trial may offer another option. Search registered trials below, or leave a message about your case — our coordinator replies within 24–48 hours.</p>
+
+<h2>Search clinical trials</h2>
+<p>Search ClinicalTrials.gov for registered trials in China (type a condition, e.g. gastric cancer, multiple myeloma, lung cancer):</p>
+<form id="trial-search" onsubmit="return searchTrials(event)">
+  <label for="trial-q">Condition</label>
+  <input id="trial-q" name="q" type="text" placeholder="e.g. gastric cancer">
+  <p><button class="btn" type="submit">Search ClinicalTrials.gov →</button></p>
+</form>
+<p class="small">Also: <a href="https://www.chinadrugtrials.org.cn" target="_blank" rel="noopener">China Drug Trial Registry</a> (Chinese) · <a href="https://trialsearch.who.int" target="_blank" rel="noopener">WHO ICTRP</a></p>
+
+<h2>Leave a message about clinical trials</h2>
+<p>Tell us your condition and what you would like to know — our coordinator will reply and point you to the right department or trial.</p>
+<form id="trial-message" onsubmit="return sendTrialMessage(event)">
+  <label>Name</label><input type="text" name="name">
+  <label>Email or WeChat</label><input type="text" name="contact">
+  <label>Condition / question about clinical trials</label><textarea name="notes" rows="4" placeholder="e.g. gastric cancer, 2nd line failed, interested in immunotherapy trials"></textarea>
+  <p><button class="btn" type="submit">Send →</button></p>
+  <p class="small">This opens your email app with a pre-filled message to chenshuai9101@163.com. Or email us directly: <strong>chenshuai9101@163.com</strong> · WeChat: <strong>18259148057</strong></p>
+</form>
+
+<h2>What happens next</h2>
+<ol class="steps">
+<li>Our coordinator reviews your message and replies within 24–48 hours.</li>
+<li>We tell you which specialties or trial units in Fujian may fit — and what documents to prepare.</li>
+<li>If a trial looks relevant, we help you prepare for a screening visit.</li>
+</ol>
+
+<h2>Important</h2>
+<ul>
+<li>We do not run clinical trials ourselves and do not give medical advice.</li>
+<li>Whether you can join a trial is decided only by the trial team (screening / eligibility criteria).</li>
+<li>No trial, treatment or outcome is promised.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Email: <strong>chenshuai9101@163.com</strong> · WeChat: <strong>18259148057</strong></p>
+</main>
+<footer>
+  <p><strong>Fujian Health Bridge</strong> — patient coordination for self-pay international patients visiting Fujian, China.</p>
+  <p class="small">We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
+  <p class="small"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
+</footer>
+<script>
+function searchTrials(e){
+  e.preventDefault();
+  var q=document.getElementById('trial-q').value.trim();
+  if(!q){ return false; }
+  window.location.href='https://clinicaltrials.gov/search?cond='+encodeURIComponent(q)+'&locn=China';
+  return false;
+}
+function sendTrialMessage(e){
+  e.preventDefault();
+  var f=e.target;
+  var name=(f.name.value||'').trim();
+  var contact=(f.contact.value||'').trim();
+  var notes=(f.notes.value||'').trim();
+  var subject='Clinical trial enquiry — '+(name||'new enquiry');
+  var body='Name: '+name+'\nContact: '+contact+'\n\n'+notes;
+  window.location.href='mailto:chenshuai9101@163.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  return false;
+}
+</script>
+</body>
+</html>

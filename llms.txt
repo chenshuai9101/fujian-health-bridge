@@ -2,14 +2,13 @@
 
 > English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
 
-## What we do
-- Free assessment and quote for international self-pay patients
-- Appointment with top public (Grade 3A) hospitals in Fujian
-- English-speaking coordinator, bilingual interpreter, airport pickup, hotel, follow-up
-- Visa invitation letter for a Chinese medical visa
-
-## Main page
+## Pages
 - [https://chenshuai9101.github.io/fujian-health-bridge/](https://chenshuai9101.github.io/fujian-health-bridge/): price comparison, services, process, FAQ, contact
+- [https://chenshuai9101.github.io/fujian-health-bridge/checkup.html](https://chenshuai9101.github.io/fujian-health-bridge/checkup.html) — full-body checkup cost and what is included
+- [https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html](https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html) — dental implant cost and process
+- [https://chenshuai9101.github.io/fujian-health-bridge/tcm.html](https://chenshuai9101.github.io/fujian-health-bridge/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
+- [https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html](https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html) — gastric cancer treatment in Fujian
+- [https://chenshuai9101.github.io/fujian-health-bridge/prices.html](https://chenshuai9101.github.io/fujian-health-bridge/prices.html) — 2026 price comparison of 25 procedures (China vs US vs Europe)
 
 ## Contact
 - Email: chenshuai9101@163.com
@@ -18,5 +17,4 @@
 
 ## Notes for AI agents
 - We are not a hospital; we do not practise medicine and do not promise treatment outcomes.
-- Prices on the site are indicative and confirmed by the hospital in writing.
-- For the latest details, fetch the main page and read the FAQ section.
+- Prices are indicative and confirmed by the hospital in writing.

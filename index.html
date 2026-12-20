@@ -56,6 +56,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
     <a href="gastric-cancer.html">Gastric cancer</a>
     <a href="prices.html">Prices</a>
     <a href="accompaniment.html">Accompaniment</a>
+    <a href="clinical-trials.html">Clinical trials</a>
     <a href="assessment.html">Free record review</a>
     <a href="#contact">Contact</a>
       <a href="zh.html">中文</a>
@@ -99,6 +100,7 @@ button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
     <div class="card"><h3><a href="tcm.html">TCM &amp; rehabilitation</a></h3><p>Acupuncture, tuina, post-op rehab and chronic pain programmes.</p></div>
     <div class="card"><h3><a href="gastric-cancer.html">Cancer &amp; complex care</a></h3><p>Gastric/colorectal cancer, haematology, CAR-T, BNCT — a second opinion from senior specialists.</p></div>
     <div class="card"><h3><a href="accompaniment.html">Hospital accompaniment</a></h3><p>Bilingual companion: booking, registration, interpretation, records. From ¥400–800/day.</p></div>
+    <div class="card"><h3><a href="clinical-trials.html">Clinical trials</a></h3><p>Search registered trials in China and leave a message about your case.</p></div>
   </div>
 </section>
 
@@ -126,23 +128,16 @@ button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
 </section>
 
 <section id="contact">
-  <h2>Free assessment</h2>
-  <form id="assessment-form" onsubmit="return submitAssessment(event)">
-    <label>Name</label><input type="text" name="name">
-    <label>Email or WeChat</label><input type="text" name="contact">
-    <label>What do you need?</label>
-    <select name="need">
-      <option>Executive checkup</option>
-      <option>Dental implants</option>
-      <option>TCM / rehabilitation</option>
-      <option>Cancer / second opinion</option>
-      <option>Other</option>
-    </select>
-    <label>Tell us about your case</label><textarea name="notes" rows="3"></textarea>
-    <p><button class="btn" type="submit">Submit →</button></p>
-    <p class="small">Prefer a call? Email us with subject "Call request" and 2–3 times that suit you (China time).</p>
-    <p class="small">This opens your email app with a pre-filled message. Or write to us directly: <strong>chenshuai9101@163.com</strong> · WeChat: <strong>18259148057</strong></p>
-  </form>
+  <h2>Free assessment — how to email us</h2>
+  <p>Send your medical records as <strong>attachments</strong> to <strong>chenshuai9101@163.com</strong>.</p>
+  <ol class="steps">
+    <li><strong>Subject:</strong> Assessment — [Your name] — [condition]</li>
+    <li><strong>Attach:</strong> diagnosis / pathology report, discharge summary, CT / MRI / PET-CT reports, blood tests, current medicines — PDF or photos</li>
+    <li><strong>Tell us:</strong> age, sex, country, your main question, and a WhatsApp / WeChat / phone number</li>
+  </ol>
+  <p>We reply within <strong>24–48 hours</strong> with a preliminary read and a suggestion: which department and hospital in Fujian fits your case, what to prepare, and an indicative cost.</p>
+  <p>Full checklist by condition → <a href="assessment.html">Free assessment guide</a>.<br>WeChat: <strong>18259148057</strong></p>
+  <p><a class="btn" href="mailto:chenshuai9101@163.com?subject=Assessment%20%E2%80%94%20%5BYour%20name%5D">Open email app →</a></p>
 </section>
 
 <footer>
@@ -150,23 +145,5 @@ button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
   <p class="small">We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
   <p class="small"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
 </footer>
-<script>
-function submitAssessment(e){
-  e.preventDefault();
-  var f=e.target;
-  var name=(f.name.value||'').trim();
-  var contact=(f.contact.value||'').trim();
-  var need=f.need.value;
-  var notes=(f.notes.value||'').trim();
-  var subject='Free assessment — '+(name||'new enquiry');
-  var body='Name: '+name+'
-Contact: '+contact+'
-Service: '+need+'
-
-'+notes;
-  window.location.href='mailto:chenshuai9101@163.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-  return false;
-}
-</script>
 </body>
 </html>

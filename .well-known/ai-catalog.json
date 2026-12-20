@@ -55,11 +55,18 @@
       "description": "English-speaking hospital accompaniment (from ¥400-800/day)"
     },
     {
+      "identifier": "urn:ai:fujian-health-bridge:clinical-trials",
+      "displayName": "Fujian Health Bridge — clinical-trials",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/clinical-trials.html",
+      "description": "search registered clinical trials in China; leave a message about your case"
+    },
+    {
       "identifier": "urn:ai:fujian-health-bridge:assessment",
       "displayName": "Fujian Health Bridge — assessment",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/assessment.html",
-      "description": "free medical record review and preliminary assessment"
+      "description": "free assessment: how to email your medical records (checklist by condition)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:zh",

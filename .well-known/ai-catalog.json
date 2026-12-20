@@ -69,6 +69,55 @@
       "description": "free assessment: how to email your medical records (checklist by condition)"
     },
     {
+      "identifier": "urn:ai:fujian-health-bridge:de",
+      "displayName": "Fujian Health Bridge — de",
+      "type": "text/html",
+      "url": "https://healthbd.cn/de.html",
+      "description": "Deutsch — Übersicht: Preise, Leistungen, Ablauf"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:fr",
+      "displayName": "Fujian Health Bridge — fr",
+      "type": "text/html",
+      "url": "https://healthbd.cn/fr.html",
+      "description": "Français — aperçu : prix, services, déroulement"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:it",
+      "displayName": "Fujian Health Bridge — it",
+      "type": "text/html",
+      "url": "https://healthbd.cn/it.html",
+      "description": "Italiano — panoramica: prezzi, servizi, percorso"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:es",
+      "displayName": "Fujian Health Bridge — es",
+      "type": "text/html",
+      "url": "https://healthbd.cn/es.html",
+      "description": "Español — resumen: precios, servicios, proceso"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:pt",
+      "displayName": "Fujian Health Bridge — pt",
+      "type": "text/html",
+      "url": "https://healthbd.cn/pt.html",
+      "description": "Português — visão geral: preços, serviços, processo"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:nl",
+      "displayName": "Fujian Health Bridge — nl",
+      "type": "text/html",
+      "url": "https://healthbd.cn/nl.html",
+      "description": "Nederlands — overzicht: prijzen, diensten, werkwijze"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:pl",
+      "displayName": "Fujian Health Bridge — pl",
+      "type": "text/html",
+      "url": "https://healthbd.cn/pl.html",
+      "description": "Polski — przegląd: ceny, usługi, przebieg"
+    },
+    {
       "identifier": "urn:ai:fujian-health-bridge:zh",
       "displayName": "Fujian Health Bridge — zh",
       "type": "text/html",

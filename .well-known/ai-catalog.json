@@ -52,7 +52,7 @@
       "displayName": "Fujian Health Bridge — accompaniment",
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html",
-      "description": "English-speaking hospital accompaniment in Fuzhou (from ¥400-800/day)"
+      "description": "English-speaking hospital accompaniment (from ¥400-800/day)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:assessment",
@@ -60,6 +60,13 @@
       "type": "text/html",
       "url": "https://chenshuai9101.github.io/fujian-health-bridge/assessment.html",
       "description": "free medical record review and preliminary assessment"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:zh",
+      "displayName": "Fujian Health Bridge — zh",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/zh.html",
+      "description": "中文页面：海外侨胞回国体检、就医对接"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:privacy",

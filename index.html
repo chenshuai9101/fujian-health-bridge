@@ -42,9 +42,22 @@ form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18p
 label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
 input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c9d6cf;border-radius:8px;font-size:15px;font-family:inherit}
 button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.lang-switch{position:relative}
+.lang-switch summary{cursor:pointer;list-style:none;font-size:14px}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch ul{position:absolute;right:0;top:110%;background:#fff;color:#12261f;border:1px solid #e2ebe6;border-radius:8px;padding:8px 12px;list-style:none;margin:0;min-width:200px;z-index:100;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.lang-switch li a{color:#12261f;display:block;padding:4px 0;text-decoration:none}
 </style>
-<link rel="alternate" hreflang="zh" href="zh.html">
 <link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="it" href="it.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="pt" href="pt.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<link rel="alternate" hreflang="pl" href="pl.html">
+<link rel="alternate" hreflang="zh" href="zh.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
 </head>
 <body>
 <header>
@@ -59,7 +72,10 @@ button.btn{border:0;cursor:pointer;font-family:inherit;font-size:16px}
     <a href="clinical-trials.html">Clinical trials</a>
     <a href="assessment.html">Free record review</a>
     <a href="#contact">Contact</a>
-      <a href="zh.html">中文</a>
+      <details class="lang-switch"><summary>🌐 Language</summary><ul>
+      <li><a href="index.html">English (US · UK · Canada)</a></li>
+      <li><a href="de.html">Deutsch</a></li><li><a href="fr.html">Français</a></li><li><a href="it.html">Italiano</a></li><li><a href="es.html">Español</a></li><li><a href="pt.html">Português</a></li><li><a href="nl.html">Nederlands</a></li><li><a href="pl.html">Polski</a></li><li><a href="zh.html">中文</a></li>
+    </ul></details>
   </nav>
 </header>
 

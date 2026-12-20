@@ -3,19 +3,19 @@
 > English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
 
 ## Pages
-- [https://chenshuai9101.github.io/fujian-health-bridge/](https://chenshuai9101.github.io/fujian-health-bridge/) — price comparison, services, process, FAQ, contact
-- [https://chenshuai9101.github.io/fujian-health-bridge/checkup.html](https://chenshuai9101.github.io/fujian-health-bridge/checkup.html) — full-body checkup cost and what is included
-- [https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html](https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html) — dental implant cost and process
-- [https://chenshuai9101.github.io/fujian-health-bridge/tcm.html](https://chenshuai9101.github.io/fujian-health-bridge/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
-- [https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html](https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html) — gastric cancer treatment in Fujian
-- [https://chenshuai9101.github.io/fujian-health-bridge/prices.html](https://chenshuai9101.github.io/fujian-health-bridge/prices.html) — 2026 price comparison of 25 procedures
-- [https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html](https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html) — English-speaking hospital accompaniment (from ¥400-800/day)
-- [https://chenshuai9101.github.io/fujian-health-bridge/clinical-trials.html](https://chenshuai9101.github.io/fujian-health-bridge/clinical-trials.html) — search registered clinical trials in China; leave a message about your case
-- [https://chenshuai9101.github.io/fujian-health-bridge/assessment.html](https://chenshuai9101.github.io/fujian-health-bridge/assessment.html) — free assessment: how to email your medical records (checklist by condition)
-- [https://chenshuai9101.github.io/fujian-health-bridge/zh.html](https://chenshuai9101.github.io/fujian-health-bridge/zh.html) — 中文页面：海外侨胞回国体检、就医对接
-- [https://chenshuai9101.github.io/fujian-health-bridge/privacy.html](https://chenshuai9101.github.io/fujian-health-bridge/privacy.html) — privacy policy
-- [https://chenshuai9101.github.io/fujian-health-bridge/terms.html](https://chenshuai9101.github.io/fujian-health-bridge/terms.html) — terms of service
-- [https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html](https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html) — medical disclaimer
+- [https://healthbd.cn/](https://healthbd.cn/) — price comparison, services, process, FAQ, contact
+- [https://healthbd.cn/checkup.html](https://healthbd.cn/checkup.html) — full-body checkup cost and what is included
+- [https://healthbd.cn/dental-implants.html](https://healthbd.cn/dental-implants.html) — dental implant cost and process
+- [https://healthbd.cn/tcm.html](https://healthbd.cn/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
+- [https://healthbd.cn/gastric-cancer.html](https://healthbd.cn/gastric-cancer.html) — gastric cancer treatment in Fujian
+- [https://healthbd.cn/prices.html](https://healthbd.cn/prices.html) — 2026 price comparison of 25 procedures
+- [https://healthbd.cn/accompaniment.html](https://healthbd.cn/accompaniment.html) — English-speaking hospital accompaniment (from ¥400-800/day)
+- [https://healthbd.cn/clinical-trials.html](https://healthbd.cn/clinical-trials.html) — search registered clinical trials in China; leave a message about your case
+- [https://healthbd.cn/assessment.html](https://healthbd.cn/assessment.html) — free assessment: how to email your medical records (checklist by condition)
+- [https://healthbd.cn/zh.html](https://healthbd.cn/zh.html) — 中文页面：海外侨胞回国体检、就医对接
+- [https://healthbd.cn/privacy.html](https://healthbd.cn/privacy.html) — privacy policy
+- [https://healthbd.cn/terms.html](https://healthbd.cn/terms.html) — terms of service
+- [https://healthbd.cn/disclaimer.html](https://healthbd.cn/disclaimer.html) — medical disclaimer
 
 ## Contact
 - Email: chenshuai9101@163.com

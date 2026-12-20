@@ -1,4 +1,4 @@
-# Fujian Health Bridge
+# Health Bridge
 
 > English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
 

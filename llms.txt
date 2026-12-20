@@ -9,6 +9,7 @@
 - [https://chenshuai9101.github.io/fujian-health-bridge/tcm.html](https://chenshuai9101.github.io/fujian-health-bridge/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
 - [https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html](https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html) — gastric cancer treatment in Fujian
 - [https://chenshuai9101.github.io/fujian-health-bridge/prices.html](https://chenshuai9101.github.io/fujian-health-bridge/prices.html) — 2026 price comparison of 25 procedures (China vs US vs Europe)
+- [https://chenshuai9101.github.io/fujian-health-bridge/assessment.html](https://chenshuai9101.github.io/fujian-health-bridge/assessment.html) — free medical record review: email records, preliminary assessment, then our suggestion
 
 ## Contact
 - Email: chenshuai9101@163.com

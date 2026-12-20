@@ -48,6 +48,13 @@
       "description": "Procedure page: cost, process, FAQ."
     },
     {
+      "identifier": "urn:ai:fujian-health-bridge:assessment",
+      "displayName": "Fujian Health Bridge — assessment",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/assessment.html",
+      "description": "Procedure page: cost, process, FAQ."
+    },
+    {
       "identifier": "urn:ai:fujian-health-bridge:llms",
       "displayName": "Machine-readable summary",
       "type": "text/plain",

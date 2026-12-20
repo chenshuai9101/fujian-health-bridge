@@ -7,6 +7,17 @@
 <meta name="description" content="How to send your medical records for a free assessment: email address, subject line, file format, and a checklist of the reports to attach for cancer, blood disorders, heart, spine, dental and TCM cases.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://healthbd.cn/assessment.html">
+<meta property="og:title" content="Free assessment — how to email your medical records (checklist by condition) | Fujian Health Bridge">
+<meta property="og:description" content="How to send your medical records for a free assessment: email address, subject line, file format, and a checklist of the reports to attach for cancer, blood disorders, heart, spine, dental and TCM cases.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://healthbd.cn/assessment.html">
+<meta property="og:image" content="https://healthbd.cn/og-image.png">
+<meta property="og:site_name" content="Fujian Health Bridge">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free assessment — how to email your medical records (checklist by condition) | Fujian Health Bridge">
+<meta name="twitter:description" content="How to send your medical records for a free assessment: email address, subject line, file format, and a checklist of the reports to attach for cancer, blood disorders, heart, spine, dental and TCM cases.">
+<meta name="twitter:image" content="https://healthbd.cn/og-image.png">
 </head>
 <body>
 <header>
@@ -94,7 +105,17 @@
 <footer>
   <p><strong>Fujian Health Bridge</strong> — patient coordination for self-pay international patients visiting Fujian, China.</p>
   <p class="small">We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
-  <p class="small"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
+  <p class="small">Fujian Health Bridge is an independent coordination service — not affiliated with, or endorsed by, any hospital, clinic or government body. <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
+  <p class="small">Share this page: <span id="share-links"></span></p>
+  <p class="small">Last updated: 21 December 2026</p>
 </footer>
+<script>
+(function(){
+  var el=document.getElementById('share-links');
+  if(!el) return;
+  var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
+  el.innerHTML='<a href="https://wa.me/?text='+t+'%20'+u+'" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:?subject='+t+'&body='+u+'">Email</a> · <a href="#" onclick="navigator.clipboard.writeText(location.href);return false;">Copy link</a>';
+})();
+</script>
 </body>
 </html>

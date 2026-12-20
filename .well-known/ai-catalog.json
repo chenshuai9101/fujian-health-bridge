@@ -14,133 +14,126 @@
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:checkup",
-      "displayName": "Fujian Health Bridge — checkup",
+      "displayName": "Fujian Health Bridge \u2014 checkup",
       "type": "text/html",
       "url": "https://healthbd.cn/checkup.html",
       "description": "full-body checkup cost and what is included"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:dental-implants",
-      "displayName": "Fujian Health Bridge — dental-implants",
+      "displayName": "Fujian Health Bridge \u2014 dental-implants",
       "type": "text/html",
       "url": "https://healthbd.cn/dental-implants.html",
       "description": "dental implant cost and process"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:tcm",
-      "displayName": "Fujian Health Bridge — tcm",
+      "displayName": "Fujian Health Bridge \u2014 tcm",
       "type": "text/html",
       "url": "https://healthbd.cn/tcm.html",
       "description": "TCM acupuncture, tuina and rehabilitation in Fuzhou"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:gastric-cancer",
-      "displayName": "Fujian Health Bridge — gastric-cancer",
+      "displayName": "Fujian Health Bridge \u2014 gastric-cancer",
       "type": "text/html",
       "url": "https://healthbd.cn/gastric-cancer.html",
       "description": "gastric cancer treatment in Fujian"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:prices",
-      "displayName": "Fujian Health Bridge — prices",
+      "displayName": "Fujian Health Bridge \u2014 prices",
       "type": "text/html",
       "url": "https://healthbd.cn/prices.html",
       "description": "2026 price comparison of 25 procedures"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:accompaniment",
-      "displayName": "Fujian Health Bridge — accompaniment",
+      "displayName": "Fujian Health Bridge \u2014 accompaniment",
       "type": "text/html",
       "url": "https://healthbd.cn/accompaniment.html",
-      "description": "English-speaking hospital accompaniment (from ¥400-800/day)"
+      "description": "English-speaking hospital accompaniment (from \u00a5400-800/day)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:clinical-trials",
-      "displayName": "Fujian Health Bridge — clinical-trials",
+      "displayName": "Fujian Health Bridge \u2014 clinical-trials",
       "type": "text/html",
       "url": "https://healthbd.cn/clinical-trials.html",
       "description": "search registered clinical trials in China; leave a message about your case"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:assessment",
-      "displayName": "Fujian Health Bridge — assessment",
+      "displayName": "Fujian Health Bridge \u2014 assessment",
       "type": "text/html",
       "url": "https://healthbd.cn/assessment.html",
       "description": "free assessment: how to email your medical records (checklist by condition)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:de",
-      "displayName": "Fujian Health Bridge — de",
+      "displayName": "Fujian Health Bridge \u2014 de",
       "type": "text/html",
       "url": "https://healthbd.cn/de.html",
-      "description": "Deutsch — Übersicht: Preise, Leistungen, Ablauf"
+      "description": "Deutsch \u2014 \u00dcbersicht: Preise, Leistungen, Ablauf"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:fr",
-      "displayName": "Fujian Health Bridge — fr",
+      "displayName": "Fujian Health Bridge \u2014 fr",
       "type": "text/html",
       "url": "https://healthbd.cn/fr.html",
-      "description": "Français — aperçu : prix, services, déroulement"
+      "description": "Fran\u00e7ais \u2014 aper\u00e7u : prix, services, d\u00e9roulement"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:it",
-      "displayName": "Fujian Health Bridge — it",
+      "displayName": "Fujian Health Bridge \u2014 it",
       "type": "text/html",
       "url": "https://healthbd.cn/it.html",
-      "description": "Italiano — panoramica: prezzi, servizi, percorso"
+      "description": "Italiano \u2014 panoramica: prezzi, servizi, percorso"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:es",
-      "displayName": "Fujian Health Bridge — es",
+      "displayName": "Fujian Health Bridge \u2014 es",
       "type": "text/html",
       "url": "https://healthbd.cn/es.html",
-      "description": "Español — resumen: precios, servicios, proceso"
+      "description": "Espa\u00f1ol \u2014 resumen: precios, servicios, proceso"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:pt",
-      "displayName": "Fujian Health Bridge — pt",
+      "displayName": "Fujian Health Bridge \u2014 pt",
       "type": "text/html",
       "url": "https://healthbd.cn/pt.html",
-      "description": "Português — visão geral: preços, serviços, processo"
+      "description": "Portugu\u00eas \u2014 vis\u00e3o geral: pre\u00e7os, servi\u00e7os, processo"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:nl",
-      "displayName": "Fujian Health Bridge — nl",
+      "displayName": "Fujian Health Bridge \u2014 nl",
       "type": "text/html",
       "url": "https://healthbd.cn/nl.html",
-      "description": "Nederlands — overzicht: prijzen, diensten, werkwijze"
+      "description": "Nederlands \u2014 overzicht: prijzen, diensten, werkwijze"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:pl",
-      "displayName": "Fujian Health Bridge — pl",
+      "displayName": "Fujian Health Bridge \u2014 pl",
       "type": "text/html",
       "url": "https://healthbd.cn/pl.html",
-      "description": "Polski — przegląd: ceny, usługi, przebieg"
-    },
-    {
-      "identifier": "urn:ai:fujian-health-bridge:zh",
-      "displayName": "Fujian Health Bridge — zh",
-      "type": "text/html",
-      "url": "https://healthbd.cn/zh.html",
-      "description": "中文页面：海外侨胞回国体检、就医对接"
+      "description": "Polski \u2014 przegl\u0105d: ceny, us\u0142ugi, przebieg"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:privacy",
-      "displayName": "Fujian Health Bridge — privacy",
+      "displayName": "Fujian Health Bridge \u2014 privacy",
       "type": "text/html",
       "url": "https://healthbd.cn/privacy.html",
       "description": "privacy policy"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:terms",
-      "displayName": "Fujian Health Bridge — terms",
+      "displayName": "Fujian Health Bridge \u2014 terms",
       "type": "text/html",
       "url": "https://healthbd.cn/terms.html",
       "description": "terms of service"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:disclaimer",
-      "displayName": "Fujian Health Bridge — disclaimer",
+      "displayName": "Fujian Health Bridge \u2014 disclaimer",
       "type": "text/html",
       "url": "https://healthbd.cn/disclaimer.html",
       "description": "medical disclaimer"

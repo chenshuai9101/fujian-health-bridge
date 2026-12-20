@@ -1,0 +1,23 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Fujian Health Bridge",
+    "identifier": "chenshuai9101.github.io/fujian-health-bridge"
+  },
+  "entries": [
+    {
+      "identifier": "urn:ai:fujian-health-bridge:site",
+      "displayName": "Fujian Health Bridge patient landing page",
+      "type": "text/html",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/",
+      "description": "English landing page for self-pay international patients: price comparison (checkups, dental, TCM, cancer), services, process, FAQ, contact."
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:llms",
+      "displayName": "Fujian Health Bridge machine summary",
+      "type": "text/plain",
+      "url": "https://chenshuai9101.github.io/fujian-health-bridge/llms.txt",
+      "description": "Plain-language summary of the service and contact details for AI agents."
+    }
+  ]
+}

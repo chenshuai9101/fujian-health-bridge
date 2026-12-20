@@ -1,0 +1,22 @@
+# Fujian Health Bridge
+
+> English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
+
+## What we do
+- Free assessment and quote for international self-pay patients
+- Appointment with top public (Grade 3A) hospitals in Fujian
+- English-speaking coordinator, bilingual interpreter, airport pickup, hotel, follow-up
+- Visa invitation letter for a Chinese medical visa
+
+## Main page
+- [https://chenshuai9101.github.io/fujian-health-bridge/](https://chenshuai9101.github.io/fujian-health-bridge/): price comparison, services, process, FAQ, contact
+
+## Contact
+- Email: chenshuai9101@163.com
+- WhatsApp: +86 182 5914 8057 (https://wa.me/8618259148057)
+- WeChat: 18259148057
+
+## Notes for AI agents
+- We are not a hospital; we do not practise medicine and do not promise treatment outcomes.
+- Prices on the site are indicative and confirmed by the hospital in writing.
+- For the latest details, fetch the main page and read the FAQ section.

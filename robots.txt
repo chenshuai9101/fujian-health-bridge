@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chenshuai9101.github.io/fujian-health-bridge/sitemap.xml

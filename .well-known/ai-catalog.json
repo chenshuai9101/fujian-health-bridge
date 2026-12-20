@@ -2,105 +2,105 @@
   "specVersion": "1.0",
   "host": {
     "displayName": "Fujian Health Bridge",
-    "identifier": "chenshuai9101.github.io/fujian-health-bridge"
+    "identifier": "healthbd.cn"
   },
   "entries": [
     {
       "identifier": "urn:ai:fujian-health-bridge:home",
       "displayName": "Fujian Health Bridge home",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/",
+      "url": "https://healthbd.cn/",
       "description": "price comparison, services, process, FAQ, contact"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:checkup",
       "displayName": "Fujian Health Bridge — checkup",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/checkup.html",
+      "url": "https://healthbd.cn/checkup.html",
       "description": "full-body checkup cost and what is included"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:dental-implants",
       "displayName": "Fujian Health Bridge — dental-implants",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/dental-implants.html",
+      "url": "https://healthbd.cn/dental-implants.html",
       "description": "dental implant cost and process"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:tcm",
       "displayName": "Fujian Health Bridge — tcm",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/tcm.html",
+      "url": "https://healthbd.cn/tcm.html",
       "description": "TCM acupuncture, tuina and rehabilitation in Fuzhou"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:gastric-cancer",
       "displayName": "Fujian Health Bridge — gastric-cancer",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/gastric-cancer.html",
+      "url": "https://healthbd.cn/gastric-cancer.html",
       "description": "gastric cancer treatment in Fujian"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:prices",
       "displayName": "Fujian Health Bridge — prices",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/prices.html",
+      "url": "https://healthbd.cn/prices.html",
       "description": "2026 price comparison of 25 procedures"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:accompaniment",
       "displayName": "Fujian Health Bridge — accompaniment",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/accompaniment.html",
+      "url": "https://healthbd.cn/accompaniment.html",
       "description": "English-speaking hospital accompaniment (from ¥400-800/day)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:clinical-trials",
       "displayName": "Fujian Health Bridge — clinical-trials",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/clinical-trials.html",
+      "url": "https://healthbd.cn/clinical-trials.html",
       "description": "search registered clinical trials in China; leave a message about your case"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:assessment",
       "displayName": "Fujian Health Bridge — assessment",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/assessment.html",
+      "url": "https://healthbd.cn/assessment.html",
       "description": "free assessment: how to email your medical records (checklist by condition)"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:zh",
       "displayName": "Fujian Health Bridge — zh",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/zh.html",
+      "url": "https://healthbd.cn/zh.html",
       "description": "中文页面：海外侨胞回国体检、就医对接"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:privacy",
       "displayName": "Fujian Health Bridge — privacy",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/privacy.html",
+      "url": "https://healthbd.cn/privacy.html",
       "description": "privacy policy"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:terms",
       "displayName": "Fujian Health Bridge — terms",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/terms.html",
+      "url": "https://healthbd.cn/terms.html",
       "description": "terms of service"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:disclaimer",
       "displayName": "Fujian Health Bridge — disclaimer",
       "type": "text/html",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/disclaimer.html",
+      "url": "https://healthbd.cn/disclaimer.html",
       "description": "medical disclaimer"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:llms",
       "displayName": "Machine-readable summary",
       "type": "text/plain",
-      "url": "https://chenshuai9101.github.io/fujian-health-bridge/llms.txt",
+      "url": "https://healthbd.cn/llms.txt",
       "description": "Plain-language summary and contact for AI agents."
     }
   ]

@@ -63,7 +63,7 @@
 <ol class="steps">
 <li><strong>To:</strong> chenshuai9101@163.com</li>
 <li><strong>Subject:</strong> Assessment — [Your name] — [condition, e.g. gastric cancer]</li>
-<li><strong>In the email body:</strong> name, age, sex, country, main question, and a WhatsApp / WeChat / phone number if you have one</li>
+<li><strong>In the email body:</strong> name, age, sex, country, main question, and a WeChat / email / phone number if you have one</li>
 <li><strong>Attach the reports</strong> — see the checklist below. PDF or JPG/PNG photos, readable, file names like <code>Wang_CT-chest_2026-12.pdf</code></li>
 </ol>
 <p class="small">You can hide ID numbers, but please keep name, date of birth and examination dates visible. If the files are large, send a Google Drive / WeTransfer link instead.</p>
@@ -116,8 +116,8 @@
 </ul>
 
 <h2>Contact</h2>
-<p>Email: <strong>chenshuai9101@163.com</strong><br>WeChat: <strong>18259148057</strong><br>WhatsApp: <a href="https://wa.me/8618259148057?text=Hello%20Health%20Bridge%2C%20I%20would%20like%20a%20free%20assessment." target="_blank" rel="noopener"><strong>+86 182 5914 8057</strong></a></p>
-<p><a class="btn" href="https://wa.me/8618259148057?text=Hello%20Health%20Bridge%2C%20I%20would%20like%20a%20free%20assessment." target="_blank" rel="noopener">Chat on WhatsApp →</a> <a class="btn alt" href="mailto:chenshuai9101@163.com?subject=Assessment%20%E2%80%94%20%5BYour%20name%5D%20%E2%80%94%20%5Bcondition%5D">Open email app →</a></p>
+<p>Email: <strong>chenshuai9101@163.com</strong><br>WeChat: <strong>18259148057</strong></p>
+<p><a class="btn alt" href="mailto:chenshuai9101@163.com?subject=Assessment%20%E2%80%94%20%5BYour%20name%5D%20%E2%80%94%20%5Bcondition%5D">Open email app →</a></p>
 </main>
 <footer>
   <p><strong>Health Bridge</strong> — patient coordination for self-pay international patients visiting Fujian, China.</p>
@@ -147,8 +147,9 @@ function buildAssessmentEmail(e){
   var el=document.getElementById('share-links');
   if(!el) return;
   var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
-  el.innerHTML='<a href="https://wa.me/?text='+t+'%20'+u+'" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:?subject='+t+'&body='+u+'">Email</a> · <a href="#" onclick="navigator.clipboard.writeText(location.href);return false;">Copy link</a>';
+  el.innerHTML='<a href="mailto:?subject='+t+'&body='+u+'">Email</a> · <a href="#" onclick="navigator.clipboard.writeText(location.href);return false;">Copy link</a>';
 })();
 </script>
+<script src="i18n-pages.js"></script>
 </body>
 </html>

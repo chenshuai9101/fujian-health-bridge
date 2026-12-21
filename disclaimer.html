@@ -66,8 +66,9 @@
   var el=document.getElementById('share-links');
   if(!el) return;
   var u=encodeURIComponent(location.href), t=encodeURIComponent(document.title);
-  el.innerHTML='<a href="https://wa.me/?text='+t+'%20'+u+'" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:?subject='+t+'&body='+u+'">Email</a> · <a href="#" onclick="navigator.clipboard.writeText(location.href);return false;">Copy link</a>';
+  el.innerHTML='<a href="mailto:?subject='+t+'&body='+u+'">Email</a> · <a href="#" onclick="navigator.clipboard.writeText(location.href);return false;">Copy link</a>';
 })();
 </script>
+<script src="i18n-pages.js"></script>
 </body>
 </html>

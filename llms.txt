@@ -1,10 +1,10 @@
 # Health Bridge
 
-> English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen).
+> English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen). Fast access to top public Grade 3A hospitals; price comparison is secondary.
 
 ## Pages
-- [https://healthbd.cn/](https://healthbd.cn/) — price comparison, services, process, FAQ, contact
-- [https://healthbd.cn/checkup.html](https://healthbd.cn/checkup.html) — full-body checkup cost and what is included
+- [https://healthbd.cn/](https://healthbd.cn/) — fast access to top public Grade 3A hospitals, services, process, transparent self-pay pricing, FAQ, contact
+- [https://healthbd.cn/checkup.html](https://healthbd.cn/checkup.html) — full-body checkup: what is included, how long it takes and cost
 - [https://healthbd.cn/dental-implants.html](https://healthbd.cn/dental-implants.html) — dental implant cost and process
 - [https://healthbd.cn/tcm.html](https://healthbd.cn/tcm.html) — TCM acupuncture, tuina and rehabilitation in Fuzhou
 - [https://healthbd.cn/gastric-cancer.html](https://healthbd.cn/gastric-cancer.html) — gastric cancer treatment in Fujian

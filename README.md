@@ -1,11 +1,12 @@
 # Health Bridge
 
-English-language patient coordination for **self-pay international patients** visiting Fuzhou / Xiamen, Fujian, China.
+English-language patient coordination for **self-pay international patients** visiting Fuzhou / Xiamen, Fujian, China. Fast access to top public Grade 3A hospitals — price transparency is the second layer, not the headline.
 
 **Website:** https://healthbd.cn/
 
 ## What we help with
 
+- Top public Grade 3A hospitals and International Medical Departments, with appointments in days rather than months
 - Full-body checkup (from $550–1,200; US comparison $5,000–8,500)
 - Dental implants (from $800–1,600 per tooth)
 - TCM and rehabilitation (acupuncture, tuina, post-op rehab)

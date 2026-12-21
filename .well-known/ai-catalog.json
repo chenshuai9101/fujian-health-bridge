@@ -10,14 +10,14 @@
       "displayName": "Health Bridge home",
       "type": "text/html",
       "url": "https://healthbd.cn/",
-      "description": "price comparison, services, process, FAQ, contact"
+      "description": "fast access to top public Grade 3A hospitals, services, process, transparent self-pay pricing, FAQ, contact"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:checkup",
       "displayName": "Health Bridge — checkup",
       "type": "text/html",
       "url": "https://healthbd.cn/checkup.html",
-      "description": "full-body checkup cost and what is included"
+      "description": "full-body checkup: what is included, how long it takes and cost"
     },
     {
       "identifier": "urn:ai:fujian-health-bridge:dental-implants",

@@ -172,6 +172,20 @@
       "type": "text/html",
       "url": "https://healthbd.cn/hematology.html",
       "description": "Blood cancers and CAR-T in China — second opinion and cost"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:why-china",
+      "displayName": "Why China — 2026 access data",
+      "type": "text/html",
+      "url": "https://healthbd.cn/why-china.html",
+      "description": "2026 wait-time and access data for the US, UK, Canada, Australia and Germany; why patients consider China"
+    },
+    {
+      "identifier": "urn:ai:fujian-health-bridge:about",
+      "displayName": "About Health Bridge",
+      "type": "text/html",
+      "url": "https://healthbd.cn/about.html",
+      "description": "who we are, independence, verification and how we are paid"
     }
   ]
 }

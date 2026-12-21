@@ -42,6 +42,23 @@
 <h1>Free assessment: how to send your medical records by email</h1>
 <p class="lead">Send your medical records as <strong>attachments</strong> to <strong>chenshuai9101@163.com</strong>. Within 24–48 hours we send you a short written suggestion: which department and hospital in Fujian fits your case, what to prepare, and an indicative cost.</p>
 
+<h2>Quick email form</h2>
+<p>Fill in the fields and we will open your email app with a pre-filled message to <strong>chenshuai9101@163.com</strong>. Please attach your reports before sending.</p>
+<form id="assessment-form" class="assess" onsubmit="return buildAssessmentEmail(event)">
+  <label for="a-name">Your name</label>
+  <input id="a-name" name="name" type="text" required>
+  <label for="a-contact">Email, WeChat or phone</label>
+  <input id="a-contact" name="contact" type="text" required>
+  <label for="a-country">Country</label>
+  <input id="a-country" name="country" type="text">
+  <label for="a-condition">Condition / specialty</label>
+  <input id="a-condition" name="condition" type="text" placeholder="e.g. gastric cancer, dental implants, checkup" required>
+  <label for="a-question">Your main question</label>
+  <textarea id="a-question" name="question" rows="4" required></textarea>
+  <p><button class="btn" type="submit">Create email →</button></p>
+  <p class="small" id="assessment-status" role="status">This opens your email app with a pre-filled message. Attachments must be added in the email app.</p>
+</form>
+
 <h2>How to email us</h2>
 <ol class="steps">
 <li><strong>To:</strong> chenshuai9101@163.com</li>
@@ -106,10 +123,26 @@
   <p><strong>Health Bridge</strong> — patient coordination for self-pay international patients visiting Fujian, China.</p>
   <p class="small">We are not a hospital and do not provide medical advice. We do not promise treatment outcomes. Prices are indicative and confirmed by the hospital in writing.</p>
   <p class="small">Health Bridge is an independent coordination service — not affiliated with, or endorsed by, any hospital, clinic or government body. <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="disclaimer.html">Medical disclaimer</a></p>
+  <p class="small">More: <a href="how-it-works.html">How it works</a> · <a href="visa.html">Visa guide</a> · <a href="faq.html">FAQ</a> · <a href="hematology.html">Blood cancers &amp; CAR-T</a></p>
   <p class="small">Share this page: <span id="share-links"></span></p>
   <p class="small">Last updated: 21 December 2026</p>
 </footer>
 <script>
+function buildAssessmentEmail(e){
+  e.preventDefault();
+  var f=e.target;
+  function v(n){ return (f[n] && f[n].value || '').trim(); }
+  var name=v('name'), contact=v('contact'), country=v('country'), condition=v('condition'), question=v('question');
+  if(!name || !condition || !question){
+    alert('Please fill in your name, condition and main question.');
+    return false;
+  }
+  var subject='Assessment — '+name+' — '+condition;
+  var body='Name: '+name+'\nCountry: '+country+'\nContact (email / WeChat / phone): '+contact+'\nCondition / specialty: '+condition+'\n\nMain question:\n'+question+'\n\n(Please attach your reports before sending: pathology report, discharge summary, CT/MRI/PET-CT reports, blood tests, current medicines.)\n';
+  window.location.href='mailto:chenshuai9101@163.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  document.getElementById('assessment-status').textContent='Opening your email app… If nothing happens, email chenshuai9101@163.com directly.';
+  return false;
+}
 (function(){
   var el=document.getElementById('share-links');
   if(!el) return;

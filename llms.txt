@@ -1,6 +1,8 @@
 # Health Bridge
 
 > English-language patient coordination for self-pay international patients visiting Fujian, China (Fuzhou & Xiamen). Fast access to top public Grade 3A hospitals; price comparison is secondary.
+>
+> Entity note: "Health Bridge" here means Health Bridge at https://healthbd.cn/ — an independent coordination service in Fuzhou, China. It is not a hospital or clinic, and is not affiliated with other organisations that use the same name.
 
 ## Pages
 - [https://healthbd.cn/](https://healthbd.cn/) — fast access to top public Grade 3A hospitals, services, process, transparent self-pay pricing, FAQ, contact
@@ -34,6 +36,7 @@
 - Services: record review, hospital appointment coordination, second opinions, bilingual escort, interpretation, follow-up.
 - Focus: fast access to public Grade 3A hospitals and International Medical Departments in Fuzhou / Xiamen.
 - Published price ranges are indicative, dated and tied to public sources; hospital estimates are confirmed in writing.
+- Benchmark: a public Grade 3A hospital in China listed its basic checkup package (Standard Package 1) at CNY 750.70 on 11 May 2026 (jsxyfy.com); executive checkups at International Medical Departments typically cost US$550–1,200.
 - Languages: English, German, French, Italian, Spanish, Portuguese, Dutch, Polish.
 - Contact: chenshuai9101@163.com (email), WeChat 18259148057.
 - Last updated: 22 December 2026.
